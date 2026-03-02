@@ -1,0 +1,103 @@
+<html lang="en"><head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-
+scale=1.0">
+
+<title>Bootstrap Activity</title>
+
+<!-- LOCAL BOOTSTRAP CSS -->
+
+<link rel="stylesheet" href="esteban_bootstrap_exercises/assets/bootstrap/css/bootstrap.min.css">
+
+</head>
+
+<body class="bg-light">
+
+<!-- CONTENT GOES HERE -->
+
+    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 1 - Profile Cards</title>
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+
+
+
+  <div class="container py-4">
+    <h3 class="mb-3">Activity 1: Responsive Profile Cards</h3>
+    <p class="text-muted">Goal: Display 3 cards on desktop, 2 on tablet, and 1 on mobile.</p>
+
+    <div class="row g-3">
+        
+      <!-- CARD 1 -->
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body text-center">
+            <img src="assets/images/male_starter_pfp.png" class="rounded-circle mx-auto mb-3 img-fluid" style="width:200px; height:200px; object-fit:cover;" alt="Profile Image">
+            <h5 class="mb-0">Jamie Ryler Lappland</h5>
+            <small class="text-muted">Student</small>
+
+            <p class="mt-2 small">
+              Loves technology and enjoys building web pmarages using Bootstrap.
+            </p>
+
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+              <button class="btn btn-primary">Message</button>
+              <button class="btn btn-outline-secondary">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body text-center">
+            <img src="assets/images/female_starter_pfp.png" class="rounded-circle mx-auto mb-3 img-fluid" style="width:200px; height:200px; object-fit:cover;" alt="Profile Image">
+            <h5 class="mb-0">Jane Doe</h5>
+            <small class="text-muted">Designer</small>
+
+            <p class="mt-2 small">
+              Focuses on clean layout, good spacing, and modern UI design.
+            </p>
+
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+              <button class="btn btn-primary">Message</button>
+              <button class="btn btn-outline-secondary">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+       
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body text-center">
+            <img src="assets/images/male_starter_pfp.png" class="rounded-circle mx-auto mb-3 img-fluid" style="width:200px; height:200px; object-fit:cover;" alt="Profile Image">
+            <h5 class="mb-0">John Doe</h5>
+            <small class="text-muted">Developer</small>
+
+            <p class="mt-2 small">
+              Interested in dashboards, forms, and admin layout using Bootstrap.
+            </p>
+
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+              <button class="btn btn-primary">Message</button>
+              <button class="btn btn-outline-secondary">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="esteban_bootstrap_exercises/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

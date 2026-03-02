@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Activity 4 </title>
+<body>
+    <h1>Activity 4: Pass/Fail</h1>
+  <script>
+    let grade = 100;
+
+    if (grade >= 75) {
+        console.log("Passed");
+    } else {
+        console.log("Failed");
+    }
+  </script>
+
+</body>
+</html>
